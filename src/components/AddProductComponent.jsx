@@ -92,7 +92,7 @@ const AddProductComponent = () => {
                         <option value="">Select category</option>
                         <option value="televisions">TVs</option>
                         <option value="phones">Phones</option>
-                        <option value="laptops">Laptops</option>
+                        <option value="clothes">clothes</option>
                         <option value="accessories">Accessories</option>
                     </select>
                     <br />

@@ -48,7 +48,7 @@ const SignUpComponent = () => {
     }
     return (
         <div className="row justify-content-center mt-4">
-            <Navbarcomponent/>
+            <Navbarcomponent />
             <div className="col-md-6 card shadow p-4">
                 <h2>create account</h2>
                 <h5 className="text-warning">{loading}</h5>
